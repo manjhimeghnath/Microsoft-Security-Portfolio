@@ -1,4 +1,4 @@
-# Lab: Microsoft Entra ID Core Identity, Groups & Role Governance
+# Lab 1: Microsoft Entra ID Core Identity, Groups & Role Governance
 
 [![Zero Trust](https://img.shields.io/badge/Zero%20Trust-Identity%20Pillar-107C10?style=for-the-badge&logo=shield&logoColor=white)](https://www.microsoft.com/en-us/security/zero-trust)
 [![Microsoft Entra ID](https://img.shields.io/badge/Microsoft%20Entra%20ID-IAM%20%26%20Governance-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/en-us/entra/)
