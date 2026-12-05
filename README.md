@@ -17,6 +17,7 @@ Microsoft Purview
 Zero Trust Architecture
 Security Operations
 Cloud Security
+
 My goal is to become a Microsoft Security Architect and Security Evangelist by combining certification knowledge with real-world implementation experience.
 
 🎯 Mission Objectives
@@ -37,6 +38,7 @@ SC-300	🔄 In Progress
 SC-200	⏳ Planned
 SC-400	⏳ Planned
 SC-100	⏳ Planned
+
 🏗️ Portfolio Structure
 01 - Entra ID
 Identity management, users, groups, administrative units, and external identities.
@@ -81,25 +83,28 @@ Troubleshooting
 Lessons Learned
 Screenshots
 References
+
 📖 Technical Blog Series
-Planned Articles
-Authentication vs Authorization
-What is Zero Trust Architecture?
-Why Identity is the New Security Perimeter
-Understanding Conditional Access
-Building a Security Operations Center with Microsoft Sentinel
-Implementing Privileged Access Management
-Architecting Microsoft Defender XDR Solutions
+Planned Articles:
+*Authentication vs Authorization
+*What is Zero Trust Architecture?
+*Why Identity is the New Security Perimeter
+*Understanding Conditional Access
+*Building a Security Operations Center with Microsoft Sentinel
+*Implementing Privileged Access Management
+*Architecting Microsoft Defender XDR Solutions
+
 📊 Architecture Projects
 Planned architecture projects include:
 
-Microsoft Entra ID Architecture
-Zero Trust Security Architecture
-Enterprise Identity Governance Design
-Microsoft Sentinel SOC Design
-Defender XDR Architecture
-Multi-Cloud Security Architecture
-Secure Hybrid Identity Architecture
+*Microsoft Entra ID Architecture
+*Zero Trust Security Architecture
+*Enterprise Identity Governance Design
+*Microsoft Sentinel SOC Design
+*Defender XDR Architecture
+*Multi-Cloud Security Architecture
+*Secure Hybrid Identity Architecture
+
 📸 Learning Progress
 This portfolio will be continuously updated with:
 
@@ -109,6 +114,7 @@ Technical Write-ups
 KQL Queries
 Investigation Playbooks
 Security Best Practices
+
 🚀 Current Focus
 Currently preparing for:
 
@@ -122,6 +128,7 @@ Conditional Access
 Identity Protection
 Privileged Identity Management
 Identity Governance
+
 📅 Mission Timeline
 Phase	Status
 GitHub Foundation	✅ Completed
