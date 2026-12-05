@@ -9,6 +9,7 @@ Why would a customer need this solution?
 -Azure Account
 -Microsoft Entra ID
 -Administrator Access
+
 **Architecture**
 Describe the architecture.
 
@@ -16,6 +17,7 @@ Describe the architecture.
 1-Step One
 2-Step Two
 3-Step Three
+
 **Validation**
 How to verify success.
 
