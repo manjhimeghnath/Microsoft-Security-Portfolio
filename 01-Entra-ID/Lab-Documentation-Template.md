@@ -1,32 +1,32 @@
-Lab Name
-Objective
+**Lab Name
+Objective**
 Describe what this lab demonstrates.
 
-Business Requirement
+**Business Requirement**
 Why would a customer need this solution?
 
-Prerequisites
-Azure Account
-Microsoft Entra ID
-Administrator Access
-Architecture
+**Prerequisites**   
+-Azure Account
+-Microsoft Entra ID
+-Administrator Access
+**Architecture**
 Describe the architecture.
 
-Implementation Steps
-Step One
-Step Two
-Step Three
-Validation
+**Implementation Steps**
+1-Step One
+2-Step Two
+3-Step Three
+**Validation**
 How to verify success.
 
-Troubleshooting
+**Troubleshooting**
 Common issues encountered.
 
-Screenshots
+**Screenshots**
 Add screenshots here.
 
-Lessons Learned
+**Lessons Learned**
 Document key learnings.
 
-References
+**References**
 Microsoft Learn references.
