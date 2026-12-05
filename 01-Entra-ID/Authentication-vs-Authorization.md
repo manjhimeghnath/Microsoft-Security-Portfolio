@@ -1,251 +1,280 @@
-**Authentication vs Authorization**
-**Overview**
-Authentication and Authorization are two fundamental concepts in Identity and Access Management (IAM).
+# Authentication vs Authorization
 
-Although they often work together, they serve very different security purposes.
+[![Identity & Access Management](https://img.shields.io/badge/IAM-Identity%20%26%20Access%20Management-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/en-us/entra/)
+[![Microsoft Entra ID](https://img.shields.io/badge/Platform-Microsoft%20Entra%20ID-50E6FF?style=for-the-badge&logo=microsoft&logoColor=black)](https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id)
+[![Zero Trust](https://img.shields.io/badge/Architecture-Zero%20Trust-107C10?style=for-the-badge&logo=shield&logoColor=white)](https://www.microsoft.com/en-us/security/zero-trust)
 
-Understanding this distinction is critical for implementing secure access controls in Microsoft Entra ID and Zero Trust environments.
---------------------------------------------------------------------------------------------------------------------------------------
-**Learning Objectives**
+---
+
+## Overview
+
+**Authentication** and **Authorization** are two fundamental concepts in **Identity and Access Management (IAM)**. Although they often work together, they serve very different security purposes.
+
+> [!IMPORTANT]
+> Understanding this distinction is critical for implementing secure access controls in **Microsoft Entra ID** and **Zero Trust** environments.
+
+---
+
+## Learning Objectives
 
 After reading this article, you should be able to:
 
-Explain Authentication
-Explain Authorization
-Understand the relationship between the two
-Apply the concepts within Microsoft Entra ID
-Understand their role in Zero Trust architecture
---------------------------------------------------------------------------------------------------------------------------------------
-**Authentication**
+- [x] Explain **Authentication**
+- [x] Explain **Authorization**
+- [x] Understand the relationship between the two
+- [x] Apply the concepts within **Microsoft Entra ID**
+- [x] Understand their role in **Zero Trust** architecture
 
-**Definition:** Authentication is the process of verifying the identity of a user, application, or device.
+---
 
-**Authentication answers the question:**
+## Authentication
 
-Who are you?
---------------------------------------------------------------------------------------------------------------------------------------
-**Common Authentication Methods**
+### Definition
 
-**Something You Know**
--Password
--PIN
+**Authentication** is the process of verifying the identity of a user, application, or device.
 
-**Something You Have**
+> [!NOTE]
+> Authentication answers the question: **"Who are you?"**
 
--Microsoft Authenticator
--Hardware Token
--FIDO2 Security Key
+### Common Authentication Methods
 
-**Something You Are**
+| Factor Category | Examples |
+| :--- | :--- |
+| **Something You Know** | • Password<br>• PIN |
+| **Something You Have** | • Microsoft Authenticator<br>• Hardware Token<br>• FIDO2 Security Key |
+| **Something You Are** | • Fingerprint<br>• Face Recognition<br>• Retina Scan |
 
--Fingerprint
--Face Recognition
--Retina Scan
---------------------------------------------------------------------------------------------------------------------------------------
-**Microsoft Authentication Examples**
+### Microsoft Authentication Examples
 
--Microsoft Entra ID Sign-In
--Multi-Factor Authentication (MFA)
--Passwordless Authentication
--Temporary Access Pass
--Windows Hello for Business
---------------------------------------------------------------------------------------------------------------------------------------
-**Authentication Workflow**
+- **Microsoft Entra ID Sign-In**
+- **Multi-Factor Authentication (MFA)**
+- **Passwordless Authentication**
+- **Temporary Access Pass**
+- **Windows Hello for Business**
 
-graph LR
+### Authentication Workflow
 
-User --> Login
+```mermaid
+flowchart LR
+    User(["User"]) --> Login["Login"]
+    Login --> EntraID["Entra ID"]
+    EntraID --> VerifyIdentity{"Verify Identity"}
+    VerifyIdentity --> AuthenticationSuccess(["Authentication Success"])
 
-Login --> EntraID
+    style User fill:#e3f2fd,stroke:#1565c0,stroke-width:2px,color:#0d47a1
+    style Login fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2px,color:#4a148c
+    style EntraID fill:#e0f7fa,stroke:#00838f,stroke-width:2px,color:#004d40
+    style VerifyIdentity fill:#fff8e1,stroke:#ff8f00,stroke-width:2px,color:#e65100
+    style AuthenticationSuccess fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px,color:#1b5e20
+```
 
-EntraID --> VerifyIdentity
+---
 
-VerifyIdentity --> AuthenticationSuccess
---------------------------------------------------------------------------------------------------------------------------------------
-**Authorization**
-**
-Definition**
+## Authorization
 
-Authorization determines what resources an authenticated user can access.
+### Definition
 
-Authorization answers the question:
+**Authorization** determines what resources an authenticated user can access.
 
-What are you allowed to do?
+> [!NOTE]
+> Authorization answers the question: **"What are you allowed to do?"**
 
-**Authorization Examples**
+### Authorization Examples
 
--User
--Can:
+#### Standard User
+* **Can:**
+  - Read files
+  - Access Teams
+  - Access Outlook
+* **Cannot:**
+  - Create Conditional Access Policies
+  - Manage Global Administrators
 
-Read files
-Access Teams
-Access Outlook
-Cannot:
+#### Global Administrator
+* **Can:**
+  - Manage Microsoft Entra ID
+  - Create Users
+  - Manage Applications
+  - Configure Security Policies
 
-Create Conditional Access Policies
-Manage Global Administrators
---------------------------------------------------------------------------------------------------------------------------------------
-**Global Administrator**
-Can:
+### Authorization Workflow
 
-Manage Microsoft Entra ID
-Create Users
-Manage Applications
-Configure Security Policies
-Authorization Workflow
-graph LR
+```mermaid
+flowchart LR
+    AuthenticationSuccess(["Authentication Success"]) --> CheckPermissions{"Check Permissions"}
+    CheckPermissions --> AllowAccess(["Allow Access"])
+    CheckPermissions --> DenyAccess(["Deny Access"])
 
-AuthenticationSuccess --> CheckPermissions
+    style AuthenticationSuccess fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px,color:#1b5e20
+    style CheckPermissions fill:#fff8e1,stroke:#ff8f00,stroke-width:2px,color:#e65100
+    style AllowAccess fill:#e3f2fd,stroke:#1976d2,stroke-width:2px,color:#0d47a1
+    style DenyAccess fill:#ffebee,stroke:#c62828,stroke-width:2px,color:#b71c1c
+```
 
-CheckPermissions --> AllowAccess
+---
 
-CheckPermissions --> DenyAccess
---------------------------------------------------------------------------------------------------------------------------------------
-**Authentication vs Authorization**
---------------------------------------------------------------------------------------------------------------------------------------
+## Authentication vs Authorization
 
-<img width="441" height="176" alt="image" src="https://github.com/user-attachments/assets/3668e2e1-8126-4e06-bf1b-aa627a29c535" />
+| Category | Authentication | Authorization |
+| :--- | :--- | :--- |
+| **Purpose** | Verify Identity | Verify Permissions |
+| **Question** | Who are you? | What can you do? |
+| **Happens First?** | Yes | No |
+| **Failure Result** | Access Denied | Access Restricted |
+| **Example** | MFA Login | RBAC Assignment |
+| **Microsoft Example** | Entra Sign-In | Role Assignment |
 
-**Real-World Example**
-Imagine an airport.
+---
 
-**Authentication**
+## Real-World Example
+
+Imagine an **airport**.
+
+### Authentication
 Security verifies:
+- Passport
+- Identity
+- Boarding Pass
 
-Passport
-Identity
-Boarding Pass
-This confirms who you are.
+> [!TIP]
+> This confirms **who you are**.
 
-**Authorization**
+### Authorization
 Airport staff determines:
+- Which terminal you may enter
+- Whether you can access the lounge
+- Which flight you can board
 
-Which terminal you may enter
-Whether you can access the lounge
-Which flight you can board
-This determines what you are allowed to do.
+> [!TIP]
+> This determines **what you are allowed to do**.
 
-**Authentication and Authorization in Microsoft Entra ID**
---------------------------------------------------------------------------------------------------------------------------------------
-**Authentication Components**
-Password
-MFA
-Passwordless Authentication
-Temporary Access Pass
-Smart Lockout
-Authorization Components
-Role Based Access Control (RBAC)
-Administrative Units
-Group Membership
-Enterprise Application Assignments
+---
 
-**Zero Trust Perspective**
-Microsoft Zero Trust follows three guiding principles:
+## Authentication and Authorization in Microsoft Entra ID
 
-**Verify Explicitly**
-+Authenticate every request.
+### Authentication Components
+- Password
+- MFA
+- Passwordless Authentication
+- Temporary Access Pass
+- Smart Lockout
 
-**Use Least Privilege**
-+Authorize only necessary permissions.
+### Authorization Components
+- Role Based Access Control (RBAC)
+- Administrative Units
+- Group Membership
+- Enterprise Application Assignments
 
-**Assume Breach**
-+Continuously monitor access.
+---
 
-**Zero Trust Flow**
-graph LR
+## Zero Trust Perspective
 
-User --> Authentication
+Microsoft **Zero Trust** follows three guiding principles:
 
-Authentication --> MFA
+1. **Verify Explicitly** — Authenticate every request.
+2. **Use Least Privilege** — Authorize only necessary permissions.
+3. **Assume Breach** — Continuously monitor access.
 
-MFA --> ConditionalAccess
+### Zero Trust Flow
 
-ConditionalAccess --> Authorization
+```mermaid
+flowchart LR
+    User(["User"]) --> Authentication["Authentication"]
+    Authentication --> MFA["MFA"]
+    MFA --> ConditionalAccess{"Conditional Access"}
+    ConditionalAccess --> Authorization["Authorization"]
+    Authorization --> Application["Application"]
+    Application --> Logging["Logging"]
+    Logging --> Sentinel(["Microsoft Sentinel"])
 
-Authorization --> Application
+    style User fill:#e3f2fd,stroke:#1565c0,stroke-width:2px,color:#0d47a1
+    style Authentication fill:#ede7f6,stroke:#5e35b1,stroke-width:2px,color:#311b92
+    style MFA fill:#e0f2f1,stroke:#00796b,stroke-width:2px,color:#004d40
+    style ConditionalAccess fill:#fff8e1,stroke:#ff8f00,stroke-width:2px,color:#e65100
+    style Authorization fill:#e1f5fe,stroke:#0288d1,stroke-width:2px,color:#01579b
+    style Application fill:#f3e5f5,stroke:#8e24aa,stroke-width:2px,color:#4a148c
+    style Logging fill:#eceff1,stroke:#455a64,stroke-width:2px,color:#263238
+    style Sentinel fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px,color:#1b5e20
+```
 
-Application --> Logging
+---
 
-Logging --> Sentinel
+## Hands-On Lab Exercise
 
-**Hands-On Lab Exercise**
+### Authentication Lab
 
-Authentication Lab
-**Tasks**
-Create user accounts
-Configure MFA
-Configure SSPR
-Enable Passwordless Sign-In
-Validation
-Verify successful logins.
+* **Tasks:**
+  - Create user accounts
+  - Configure MFA
+  - Configure SSPR
+  - Enable Passwordless Sign-In
+* **Validation:**
+  - Verify successful logins.
 
-**Authorization Lab**
-Tasks
-Create Security Groups
-Assign Roles
-Configure Administrative Units
-Validation
-Verify resource access permissions.
+### Authorization Lab
 
-**Common Interview Questions**
---------------------------------------------------------------------------------------------------------------------------------------
-**Question 1**
-What is the difference between Authentication and Authorization?
+* **Tasks:**
+  - Create Security Groups
+  - Assign Roles
+  - Configure Administrative Units
+* **Validation:**
+  - Verify resource access permissions.
 
-**Answer**
-Authentication verifies identity.
+---
 
-Authorization verifies permissions.
+## Common Interview Questions
 
-Authentication happens before Authorization.
+<details>
+<summary><strong>Question 1:</strong> What is the difference between Authentication and Authorization?</summary>
+<br>
 
-**Question 2**
-Can Authorization occur without Authentication?
+- **Authentication** verifies identity.
+- **Authorization** verifies permissions.
+- **Authentication** happens before **Authorization**.
 
-Answer
-No.
+</details>
 
-A system must know who the user is before determining what permissions should be granted.
+<details>
+<summary><strong>Question 2:</strong> Can Authorization occur without Authentication?</summary>
+<br>
 
-**Question 3**
-How does Microsoft Entra ID perform Authorization?
+**No.** A system must know who the user is before determining what permissions should be granted.
 
-Answer
+</details>
+
+<details>
+<summary><strong>Question 3:</strong> How does Microsoft Entra ID perform Authorization?</summary>
+<br>
+
 Through:
+- **RBAC**
+- **Groups**
+- **Administrative Units**
+- **Enterprise Application Assignments**
 
-RBAC
-Groups
-Administrative Units
-Enterprise Application Assignments
+</details>
 
-**Key Takeaways**
---------------------------------------------------------------------------------------------------------------------------------------
-✅ Authentication verifies identity.
+---
 
-✅ Authorization verifies permissions.
+## Key Takeaways
 
-✅ Authentication occurs first.
+- ✅ Authentication verifies identity.
+- ✅ Authorization verifies permissions.
+- ✅ Authentication occurs first.
+- ✅ Authorization occurs second.
+- ✅ Both are essential for Zero Trust Security.
+- ✅ Microsoft Entra ID uses multiple authentication and authorization mechanisms to secure enterprise environments.
 
-✅ Authorization occurs second.
+---
 
-✅ Both are essential for Zero Trust Security.
+## Skills Covered
 
-✅ Microsoft Entra ID uses multiple authentication and authorization mechanisms to secure enterprise environments.
+`Microsoft Entra ID` `Identity and Access Management` `Authentication` `Authorization` `RBAC` `Multi-Factor Authentication` `Zero Trust`
 
-**Skills Covered**
+---
 
-+Microsoft Entra ID
-+Identity and Access Management
-+Authentication
-+Authorization
-+RBAC
-+Multi-Factor Authentication
-+Zero Trust
+## Author
 
-**Author**
-
-Meghnath
-
-Mission Security Evangelist 64
-
-SC-900 Certified | SC-300 In Progress | Future Microsoft Security Architect
+**Meghnath**  
+Mission Security Evangelist 64  
+`SC-900 Certified` | `SC-300 In Progress` | `Future Microsoft Security Architect`
