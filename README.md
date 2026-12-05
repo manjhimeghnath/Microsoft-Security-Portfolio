@@ -40,6 +40,7 @@ SC-400	⏳ Planned
 SC-100	⏳ Planned
 
 🏗️ Portfolio Structure
+
 01 - Entra ID
 Identity management, users, groups, administrative units, and external identities.
 
