@@ -1,11 +1,11 @@
-🛡️ Microsoft Security Portfolio
+**🛡️ Microsoft Security Portfolio**
 Mission Security Evangelist 64
 Learn. Build. Document. Share. Inspire.
 
 A focused 64-day journey to master Microsoft Security technologies through certifications, hands-on labs, architecture design, and portfolio development.
 
-👨‍💻 About Me
-Hi, I'm Meghnath.
+**👨‍💻 About Me**
+Hi, I'm **Meghnath**.
 
 I am a Cybersecurity Professional focused on:
 
@@ -20,7 +20,7 @@ Cloud Security
 
 My goal is to become a Microsoft Security Architect and Security Evangelist by combining certification knowledge with real-world implementation experience.
 
-🎯 Mission Objectives
+**🎯 Mission Objectives**
 This portfolio documents my progress toward:
 
 ✅ SC-300 - Microsoft Identity and Access Administrator
@@ -31,7 +31,7 @@ This portfolio documents my progress toward:
 
 ✅ SC-100 - Microsoft Cybersecurity Architect
 
-📚 Certification Journey
+**📚 Certification Journey**
 Certification	Status
 SC-900	✅ Completed
 SC-300	🔄 In Progress
@@ -39,7 +39,7 @@ SC-200	⏳ Planned
 SC-400	⏳ Planned
 SC-100	⏳ Planned
 
-🏗️ Portfolio Structure
+**🏗️ Portfolio Structure**
 
 01 - Entra ID
 Identity management, users, groups, administrative units, and external identities.
@@ -71,7 +71,7 @@ Zero Trust security models, architecture, and implementation strategies.
 10 - Security Architecture
 Enterprise security architecture and Microsoft security solution designs.
 
-🔬 Hands-On Lab Methodology
+**🔬 Hands-On Lab Methodology**
 Every lab follows a structured framework:
 
 Objective
@@ -85,7 +85,7 @@ Lessons Learned
 Screenshots
 References
 
-📖 Technical Blog Series
+**📖 Technical Blog Series**
 Planned Articles:
 *Authentication vs Authorization
 *What is Zero Trust Architecture?
@@ -95,7 +95,7 @@ Planned Articles:
 *Implementing Privileged Access Management
 *Architecting Microsoft Defender XDR Solutions
 
-📊 Architecture Projects
+**📊 Architecture Projects**
 Planned architecture projects include:
 
 *Microsoft Entra ID Architecture
@@ -106,22 +106,22 @@ Planned architecture projects include:
 *Multi-Cloud Security Architecture
 *Secure Hybrid Identity Architecture
 
-📸 Learning Progress
+**📸 Learning Progress**
 This portfolio will be continuously updated with:
 
-Lab Documentation
+**Lab Documentation**
 Security Architecture Diagrams
 Technical Write-ups
 KQL Queries
 Investigation Playbooks
 Security Best Practices
 
-🚀 Current Focus
+**🚀 Current Focus**
 Currently preparing for:
 
 SC-300 Microsoft Identity and Access Administrator
 
-Key focus areas:
+**Key focus areas:**
 
 Identity Management
 Authentication
@@ -130,20 +130,21 @@ Identity Protection
 Privileged Identity Management
 Identity Governance
 
-📅 Mission Timeline
+**📅 Mission Timeline**
 Phase	Status
 GitHub Foundation	✅ Completed
 SC-300	🔄 In Progress
 SC-200	⏳ Planned
 SC-400	⏳ Planned
 SC-100	⏳ Planned
-💡 Vision
+
+**💡 Vision**
 To build expertise in Microsoft Security technologies and contribute to the cybersecurity community through learning, implementation, architecture design, and knowledge sharing.
 
-Mission Security Evangelist 64
+**Mission Security Evangelist 64**
 Every day I learn.
 Every day I build.
 
 Every day I document.
 
-Every day I grow toward becoming a Microsoft Security Architect.
+Every day I grow toward becoming a **Microsoft Security Architect**.
