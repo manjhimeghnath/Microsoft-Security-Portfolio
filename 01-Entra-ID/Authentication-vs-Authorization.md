@@ -103,20 +103,7 @@ CheckPermissions --> DenyAccess
 --------------------------------------------------------------------------------------------------------------------------------------
 **Authentication vs Authorization**
 --------------------------------------------------------------------------------------------------------------------------------------
-Category	Authentication	Authorization
-Purpose	Verify Identity	Verify Permissions
-Question	Who are you?	What can you do?
-Happens First?	Yes	No
-Failure Result	Access Denied	Access Restricted
-Example	MFA Login	RBAC Assignment
-Microsoft Example	Entra Sign-In	Role Assignment
-Category	Authentication	Authorization
-Purpose	Verify Identity	Verify Permissions
-Question	Who are you?	What can you do?
-Happens First?	Yes	No
-Failure Result	Access Denied	Access Restricted
-Example	MFA Login	RBAC Assignment
-Microsoft Example	Entra Sign-In	Role Assignment
+
 <img width="441" height="176" alt="image" src="https://github.com/user-attachments/assets/3668e2e1-8126-4e06-bf1b-aa627a29c535" />
 
 **Real-World Example**
@@ -139,7 +126,7 @@ Which flight you can board
 This determines what you are allowed to do.
 
 **Authentication and Authorization in Microsoft Entra ID**
-
+--------------------------------------------------------------------------------------------------------------------------------------
 **Authentication Components**
 Password
 MFA
@@ -201,6 +188,7 @@ Validation
 Verify resource access permissions.
 
 **Common Interview Questions**
+--------------------------------------------------------------------------------------------------------------------------------------
 **Question 1**
 What is the difference between Authentication and Authorization?
 
@@ -231,6 +219,7 @@ Administrative Units
 Enterprise Application Assignments
 
 **Key Takeaways**
+--------------------------------------------------------------------------------------------------------------------------------------
 ✅ Authentication verifies identity.
 
 ✅ Authorization verifies permissions.
