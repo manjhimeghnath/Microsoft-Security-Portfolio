@@ -15,7 +15,7 @@ Explain Authorization
 Understand the relationship between the two
 Apply the concepts within Microsoft Entra ID
 Understand their role in Zero Trust architecture
-
+--------------------------------------------------------------------------------------------------------------------------------------
 **Authentication**
 
 **Definition:** Authentication is the process of verifying the identity of a user, application, or device.
@@ -23,7 +23,7 @@ Understand their role in Zero Trust architecture
 **Authentication answers the question:**
 
 Who are you?
-
+--------------------------------------------------------------------------------------------------------------------------------------
 **Common Authentication Methods**
 
 **Something You Know**
@@ -41,7 +41,7 @@ Who are you?
 -Fingerprint
 -Face Recognition
 -Retina Scan
-
+--------------------------------------------------------------------------------------------------------------------------------------
 **Microsoft Authentication Examples**
 
 -Microsoft Entra ID Sign-In
@@ -49,7 +49,7 @@ Who are you?
 -Passwordless Authentication
 -Temporary Access Pass
 -Windows Hello for Business
-
+--------------------------------------------------------------------------------------------------------------------------------------
 **Authentication Workflow**
 
 graph LR
@@ -61,7 +61,7 @@ Login --> EntraID
 EntraID --> VerifyIdentity
 
 VerifyIdentity --> AuthenticationSuccess
-
+--------------------------------------------------------------------------------------------------------------------------------------
 **Authorization**
 **
 Definition**
@@ -84,7 +84,7 @@ Cannot:
 
 Create Conditional Access Policies
 Manage Global Administrators
-
+--------------------------------------------------------------------------------------------------------------------------------------
 **Global Administrator**
 Can:
 
@@ -100,9 +100,9 @@ AuthenticationSuccess --> CheckPermissions
 CheckPermissions --> AllowAccess
 
 CheckPermissions --> DenyAccess
-
+--------------------------------------------------------------------------------------------------------------------------------------
 **Authentication vs Authorization**
-
+--------------------------------------------------------------------------------------------------------------------------------------
 Category	Authentication	Authorization
 Purpose	Verify Identity	Verify Permissions
 Question	Who are you?	What can you do?
@@ -110,6 +110,14 @@ Happens First?	Yes	No
 Failure Result	Access Denied	Access Restricted
 Example	MFA Login	RBAC Assignment
 Microsoft Example	Entra Sign-In	Role Assignment
+Category	Authentication	Authorization
+Purpose	Verify Identity	Verify Permissions
+Question	Who are you?	What can you do?
+Happens First?	Yes	No
+Failure Result	Access Denied	Access Restricted
+Example	MFA Login	RBAC Assignment
+Microsoft Example	Entra Sign-In	Role Assignment
+<img width="441" height="176" alt="image" src="https://github.com/user-attachments/assets/3668e2e1-8126-4e06-bf1b-aa627a29c535" />
 
 **Real-World Example**
 Imagine an airport.
