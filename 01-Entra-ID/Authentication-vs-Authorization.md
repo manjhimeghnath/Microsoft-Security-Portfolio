@@ -243,6 +243,9 @@ Enterprise Application Assignments
 +Zero Trust
 
 **Author**
+
 Meghnath
+
 Mission Security Evangelist 64
+
 SC-900 Certified | SC-300 In Progress | Future Microsoft Security Architect
