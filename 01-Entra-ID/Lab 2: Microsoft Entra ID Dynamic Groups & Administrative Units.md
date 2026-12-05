@@ -1,4 +1,4 @@
-# Lab2: Microsoft Entra ID Dynamic Groups & Administrative Units
+# Lab 2: Microsoft Entra ID Dynamic Groups & Administrative Units
 
 [![Zero Trust](https://img.shields.io/badge/Zero%20Trust-Use%20Least%20Privilege-107C10?style=for-the-badge&logo=shield&logoColor=white)](https://www.microsoft.com/en-us/security/zero-trust)
 [![Microsoft Entra ID](https://img.shields.io/badge/Microsoft%20Entra%20ID-Dynamic%20Groups%20%26%20AUs-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-membership)
