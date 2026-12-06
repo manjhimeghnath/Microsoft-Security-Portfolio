@@ -1,4 +1,4 @@
-# Lab: Microsoft Purview Data Classification, Sensitivity Labels & DLP
+# Lab 1: Microsoft Purview Data Classification, Sensitivity Labels & DLP
 
 [![Zero Trust](https://img.shields.io/badge/Zero%20Trust-Protect%20Data-107C10?style=for-the-badge&logo=shield&logoColor=white)](https://www.microsoft.com/en-us/security/zero-trust)
 [![Microsoft Purview](https://img.shields.io/badge/Microsoft%20Purview-Data%20Security%20%26%20Governance-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/en-us/purview/)
