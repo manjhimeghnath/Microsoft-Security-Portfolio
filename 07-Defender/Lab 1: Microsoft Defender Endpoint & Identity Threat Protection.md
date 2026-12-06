@@ -1,4 +1,4 @@
-# Lab: Microsoft Defender Endpoint & Identity Threat Protection
+# Lab 1: Microsoft Defender Endpoint & Identity Threat Protection
 
 [![Zero Trust](https://img.shields.io/badge/Zero%20Trust-Assume%20Breach-107C10?style=for-the-badge&logo=shield&logoColor=white)](https://www.microsoft.com/en-us/security/zero-trust)
 [![Microsoft Defender](https://img.shields.io/badge/Microsoft%20Defender-XDR%20%26%20Security%20Portal-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/en-us/defender-xdr/)
