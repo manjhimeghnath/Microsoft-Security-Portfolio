@@ -1,4 +1,4 @@
-# Microsoft Security & Zero Trust Hands-On Lab Repository
+#Lab:0 Microsoft Security & Zero Trust Hands-On Lab Repository
 
 [![Zero Trust](https://img.shields.io/badge/Zero%20Trust-Verify%20Explicitly%20%7C%20Least%20Privilege%20%7C%20Assume%20Breach-107C10?style=for-the-badge&logo=shield&logoColor=white)](https://www.microsoft.com/en-us/security/zero-trust)
 [![Microsoft Entra ID](https://img.shields.io/badge/Microsoft%20Entra%20ID-Identity%20%26%20Governance-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra)
