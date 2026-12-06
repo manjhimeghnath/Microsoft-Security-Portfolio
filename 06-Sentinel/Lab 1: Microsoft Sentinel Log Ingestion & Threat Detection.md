@@ -1,4 +1,4 @@
-# Lab: Microsoft Sentinel Log Ingestion & Threat Detection
+# Lab 1: Microsoft Sentinel Log Ingestion & Threat Detection
 
 [![Zero Trust](https://img.shields.io/badge/Zero%20Trust-Assume%20Breach-107C10?style=for-the-badge&logo=shield&logoColor=white)](https://www.microsoft.com/en-us/security/zero-trust)
 [![Microsoft Sentinel](https://img.shields.io/badge/Microsoft%20Sentinel-Cloud%20SIEM%20%26%20SOAR-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/en-us/azure/sentinel/overview)
