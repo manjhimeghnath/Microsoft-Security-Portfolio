@@ -938,7 +938,7 @@ A["🚨 Alert"]
 
 --> G["✅ Remediation"]
 ```
-#🎨 Mermaid File 2 - Identity Response Workflow (Identity-Protection.mmd)
+# 🎨 Mermaid File 2 - Identity Response Workflow (Identity-Protection.mmd)
 ```mermaid
 %%{init: {'theme':'dark'}}%%
 
@@ -956,7 +956,7 @@ A["🌐 Suspicious Login"]
 
 --> F["✅ Threat Contained"]
 ```
-#🎨 Mermaid File 3 - Ransomware Response Journey (Ransomware-SOAR.mmd)
+# 🎨 Mermaid File 3 - Ransomware Response Journey (Ransomware-SOAR.mmd)
 ```mermaid
 %%{init: {'theme':'dark'}}%%
 
