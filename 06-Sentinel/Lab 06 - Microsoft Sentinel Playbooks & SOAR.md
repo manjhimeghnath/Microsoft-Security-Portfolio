@@ -918,9 +918,77 @@ https://learn.microsoft.com/azure/sentinel/
 
 ---
 
-# 🚀 Next Lab
+# 🎨 Mermaid File 1 - SOAR Architecture (SOAR-Architecture.mmd)
+```mermaid
+%%{init: {'theme':'dark'}}%%
 
-Lab 07 – Threat Hunting with KQL
+flowchart LR
+
+A["🚨 Alert"]
+
+--> B["📁 Incident"]
+
+--> C["⚙ Automation Rule"]
+
+--> D["🤖 Playbook"]
+
+--> E["🔄 Azure Logic App"]
+
+--> F["🛡 Response"]
+
+--> G["✅ Remediation"]
+```
+#🎨 Mermaid File 2 - Identity Response Workflow (Identity-Protection.mmd)
+```mermaid
+%%{init: {'theme':'dark'}}%%
+
+flowchart TD
+
+A["🌐 Suspicious Login"]
+
+--> B["🚨 Sentinel Alert"]
+
+--> C["🤖 Playbook"]
+
+--> D["👤 Disable User"]
+
+--> E["📧 Notify IAM Team"]
+
+--> F["✅ Threat Contained"]
+```
+#🎨 Mermaid File 3 - Ransomware Response Journey (Ransomware-SOAR.mmd)
+```mermaid
+%%{init: {'theme':'dark'}}%%
+
+journey
+
+title Automated Ransomware Response
+
+section Detection
+
+Malware Alert : 5: Sentinel
+
+Incident Created : 5: Sentinel
+
+section Automation
+
+Playbook Triggered : 5: SOAR
+
+Endpoint Isolated : 5: Defender
+
+section Communication
+
+SOC Notified : 5: Teams
+
+Management Notified : 4: Email
+
+section Resolution
+
+Containment : 5: Analyst
+
+Remediation : 5: Analyst
+```
+# Next Lab 07 – Threat Hunting with KQL
 
 Topics:
 
